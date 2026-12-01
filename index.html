@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CI/CD Assignment - FA23-BSE-072</title>
+</head>
+<body>
+  <h1 id="heading">CI/CD Pipeline Assignment</h1>
+  <p id="student-name">Name: Muhammad Huzaifa</p>
+  <p id="roll-number">Roll Number: FA23-BSE-072</p>
+  <button id="message-btn">Click Me</button>
+  <p id="message"></p>
+  <input type="text" id="text-input" placeholder="Type something here">
+  <button id="submit-btn">Submit</button>
+  <p id="output"></p>
+  <script>
+    document.getElementById("message-btn").addEventListener("click", function () {
+      document.getElementById("message").textContent = "Hello! The button works.";
+    });
+    document.getElementById("submit-btn").addEventListener("click", function () {
+      var value = document.getElementById("text-input").value;
+      document.getElementById("output").textContent = "You entered: " + value;
+    });
+  </script>
+</body>
+</html>
